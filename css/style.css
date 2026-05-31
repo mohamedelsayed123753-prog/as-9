@@ -686,3 +686,14 @@ textarea {
 .swal-container {
   z-index: 9999 !important;
 }
+
+/* --- RESPONSIVE OVERLAY (ADDED WITHOUT CHANGING ORIGINAL CODE) --- */
+@media (max-width: 768px) {
+  .modal-dialog {
+    width: 90% !important;
+  }
+  body {
+    width: 100% !important;
+    overflow-x: hidden !important;
+  }
+}
